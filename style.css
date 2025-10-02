@@ -1,0 +1,153 @@
+@font-face {
+    font-family: f1;
+    src: url(/Magenta\ Rose.ttf);
+}
+
+@font-face {
+    font-family: f2;
+    src: url(/MatiRasaDemoRegular.ttf);
+}
+
+*{
+    margin : 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width:100% ;
+    height :100%;
+    background: linear-gradient(black 80%, rgb(48, 19, 68));
+    
+}
+
+.main a{
+    text-decoration: none;
+    padding-left: 20px;
+    color: red;
+
+    text-shadow: 
+    0 0 5px #e91038, 
+    0 0 10px #e91038, 
+    0 0 20px #e91038, 
+    0 0 40px #e91038;
+}
+
+.navbar{
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    padding : 30px 30px; 
+}
+
+
+
+.main>h1{
+    color:antiquewhite;
+    font-family: f1;
+    font-size: 180px;
+    /* text-align: center; */
+    padding-left: 200px;
+    padding-top: 20px;
+
+    text-shadow: 
+    0 0 5px #ab34ab, 
+    0 0 10px #bf45bf, 
+    0 0 20px #ff00ff, 
+    0 0 40px #ff00ff;
+}
+
+
+.imgs> img{
+    height: 200px;
+    position: absolute; 
+    border-radius: 15px;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 10px #ff00ff;
+} 
+
+.imgs> img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff00ff,
+                0 0 40px #ff00ff,
+                0 0 60px #ff00ff;
+}
+
+#i1{
+    width:250px;
+    position: absolute;
+    left: 40%;
+    bottom: 82%;
+}
+
+.imgs #i2{
+    height: 230px;
+    left:80%;
+    bottom: 60%;
+}
+.imgs #i3{
+    height: 250px;
+    left: 35% ;
+    bottom: 5%;
+    border-radius: 50%;
+    z-index: 10;
+}
+.imgs #i4{
+    height: 300px;
+    left: 25% ;
+    bottom: 10%;
+    border-radius: 35%;
+    /* transform: rotate(340deg); */
+}
+
+.imgs #i5{
+    height: 250px;
+    left: 55% ;
+    bottom: 120px;
+    
+}
+.imgs #i6{
+    height: 300px;
+    left: 65% ;
+    bottom: 10px;
+    
+}
+
+.description{
+    color: white;
+    /* width: 100px; */
+    margin-left :40px;
+    padding-top : 50px;
+}
+.description h1 {
+    font-size: 40px;
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+    margin-bottom: 15px;
+}
+.description p {
+    font-family: f1;
+    font-size: 18px;
+    line-height: 1.6;   /* spacing between lines */
+    max-width: 400px;   /* keep text in 2 lines */
+}
+
+.credit{
+    
+    color: rgb(214, 7, 255);
+    /* background-color: #fff; */
+    /* height: 50px;
+    width: 50px; */
+    text-shadow: 0 0 20px #506821,
+                0 0 40px #ff00ff,
+                0 0 60px #ff00ff;
+
+    position: absolute;
+    right: 5%;
+    bottom: 3%;
+}
+
+.credit p{
+    font-family: f2;
+    font-size: 30px;
+}
